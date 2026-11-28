@@ -24,6 +24,7 @@ Welcome to the SeedVault project documentation directory. All core architectural
 
 MEMBERS:
 
-ANTHEA JANE P. ABAYGAR 
+
+ANTHEA JANE P. ABAYGAR, 
 MARY ANN G. CASABUENA 
 
