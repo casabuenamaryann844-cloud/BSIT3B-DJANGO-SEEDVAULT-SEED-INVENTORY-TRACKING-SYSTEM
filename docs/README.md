@@ -23,7 +23,6 @@ Welcome to the SeedVault project documentation directory. All core architectural
 - **Distribution Views**: [`apps/info/views.py`](../apps/info/views.py)
 
 MEMBERS:
-
 ANTHEA JANE P. ABAYGAR 
 MARY ANN G. CASABUENA 
 
